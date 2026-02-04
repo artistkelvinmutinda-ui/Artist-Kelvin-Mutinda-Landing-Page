@@ -1,0 +1,5 @@
+# Kelvin Mutinda — Artist site
+# Deploy: drag the "Kelvin Site" folder into Netlify Drop, or connect a GitHub repo that contains this folder.
+
+[build]
+  publish = "."
